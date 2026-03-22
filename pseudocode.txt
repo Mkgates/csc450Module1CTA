@@ -1,0 +1,15 @@
+START
+    Set firstName to "Bradley"
+    Set lastName to "Padia"
+    Set homeAddress to "12321 1st Street"
+    Set city to "Aurora"
+    Set state to "CO"
+    Set zip to "80013"
+
+    Display First Name
+    Display Last Name
+    Display Home Address
+    Display City
+    Display State
+    Display Zip Code
+END
